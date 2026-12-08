@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <defs>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="#232323" stroke-width="1"/>
+    </pattern>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="800" fill="#1b1b1b"/>
+  <rect width="1200" height="800" fill="url(#grid)" opacity=".7"/>
+
+  <!-- price tag -->
+  <g transform="translate(196 236) rotate(-14)">
+    <path d="M 0 26 A 26 26 0 0 1 26 0 H 148 L 208 56 L 148 112 H 26 A 26 26 0 0 1 0 86 Z" fill="#c6f135"/>
+    <circle cx="38" cy="56" r="13" fill="#1b1b1b"/>
+    <rect x="70" y="34" width="102" height="12" rx="6" fill="#141414" opacity=".82"/>
+    <rect x="70" y="58" width="70" height="10" rx="5" fill="#141414" opacity=".55"/>
+    <rect x="70" y="80" width="86" height="10" rx="5" fill="#141414" opacity=".3"/>
+  </g>
+
+  <!-- chart -->
+  <line x1="680" y1="212" x2="680" y2="520" stroke="#333" stroke-width="2"/>
+  <line x1="680" y1="520" x2="1050" y2="520" stroke="#333" stroke-width="2"/>
+  <g stroke="#2a2a2a" stroke-width="1.5">
+    <line x1="680" y1="440" x2="1050" y2="440"/>
+    <line x1="680" y1="360" x2="1050" y2="360"/>
+    <line x1="680" y1="280" x2="1050" y2="280"/>
+  </g>
+  <path d="M690 505 L 1030 292" fill="none" stroke="#c6f135" stroke-width="16" opacity=".28" filter="url(#soft)"/>
+  <path d="M690 505 L 1030 292" fill="none" stroke="#c6f135" stroke-width="5" stroke-dasharray="16 12" stroke-linecap="round"/>
+  <g fill="#3d3d3d">
+    <circle cx="706" cy="492" r="7"/><circle cx="742" cy="466" r="7"/><circle cx="776" cy="486" r="7"/>
+    <circle cx="812" cy="438" r="7"/><circle cx="852" cy="452" r="7"/><circle cx="892" cy="398" r="7"/>
+    <circle cx="930" cy="414" r="7"/><circle cx="966" cy="356" r="7"/><circle cx="1000" cy="372" r="7"/>
+    <circle cx="1024" cy="312" r="7"/>
+  </g>
+  <g fill="#c6f135">
+    <circle cx="742" cy="466" r="7"/><circle cx="892" cy="398" r="7"/><circle cx="1024" cy="312" r="7"/>
+  </g>
+
+  <!-- car -->
+  <path d="M120 600 L 126 548 C 130 526 150 516 180 512 L 268 506 C 290 492 314 472 350 468 L 458 464 C 494 464 518 484 538 508 L 578 516 C 598 522 606 542 608 564 L 612 600 Z" fill="#262626" stroke="#454545" stroke-width="3"/>
+  <path d="M132 546 C 136 524 156 514 184 510 L 268 504" fill="none" stroke="#c6f135" stroke-width="3" opacity=".5"/>
+  <path d="M340 504 L 452 500 L 442 476 L 386 478 Z" fill="#c6f135" opacity=".14" stroke="#c6f135" stroke-opacity=".3" stroke-width="2"/>
+  <line x1="404" y1="504" x2="404" y2="592" stroke="#3a3a3a" stroke-width="2"/>
+  <circle cx="230" cy="600" r="52" fill="#141414" stroke="#3a3a3a" stroke-width="14"/>
+  <circle cx="230" cy="600" r="18" fill="#1b1b1b" stroke="#c6f135" stroke-width="5"/>
+  <circle cx="500" cy="600" r="52" fill="#141414" stroke="#3a3a3a" stroke-width="14"/>
+  <circle cx="500" cy="600" r="18" fill="#1b1b1b" stroke="#c6f135" stroke-width="5"/>
+  <line x1="90" y1="656" x2="1120" y2="656" stroke="#2c2c2c" stroke-width="2"/>
+
+  <text x="120" y="726" font-family="'JetBrains Mono',monospace" font-size="19" letter-spacing="5" fill="#6f7d22">PRICE PREDICTION</text>
+</svg>

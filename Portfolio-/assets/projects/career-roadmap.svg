@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <defs>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="#232323" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="orb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c6f135" stop-opacity=".9"/>
+      <stop offset="55%" stop-color="#c6f135" stop-opacity=".18"/>
+      <stop offset="100%" stop-color="#c6f135" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="800" fill="#1b1b1b"/>
+  <rect width="1200" height="800" fill="url(#grid)" opacity=".7"/>
+
+  <!-- faint network -->
+  <g stroke="#2f2f2f" stroke-width="2" fill="none" opacity=".8">
+    <path d="M120 220 L 250 300 L 210 430 L 90 470"/>
+    <path d="M250 300 L 400 250 L 470 360"/>
+    <path d="M1010 640 L 1080 560 L 1030 470"/>
+    <path d="M1010 640 L 900 690"/>
+  </g>
+  <g fill="#3a3a3a">
+    <circle cx="120" cy="220" r="5"/><circle cx="250" cy="300" r="5"/><circle cx="210" cy="430" r="5"/>
+    <circle cx="90" cy="470" r="4"/><circle cx="400" cy="250" r="4"/><circle cx="470" cy="360" r="5"/>
+    <circle cx="1010" cy="640" r="5"/><circle cx="1080" cy="560" r="4"/><circle cx="1030" cy="470" r="4"/>
+    <circle cx="900" cy="690" r="4"/>
+  </g>
+
+  <!-- roadmap path -->
+  <path d="M120 650 C 250 646 300 560 360 540 C 440 512 470 430 560 420 C 650 410 690 332 780 300 C 860 272 900 208 990 188"
+        fill="none" stroke="#2e2e2e" stroke-width="14" stroke-linecap="round"/>
+  <path d="M120 650 C 250 646 300 560 360 540 C 440 512 470 430 560 420 C 620 414 652 372 690 350"
+        fill="none" stroke="#c6f135" stroke-width="6" stroke-linecap="round"/>
+  <path d="M120 650 C 250 646 300 560 360 540 C 440 512 470 430 560 420 C 620 414 652 372 690 350"
+        fill="none" stroke="#c6f135" stroke-width="18" stroke-linecap="round" opacity=".3" filter="url(#soft)"/>
+
+  <!-- milestones -->
+  <g>
+    <circle cx="360" cy="540" r="17" fill="#1b1b1b" stroke="#c6f135" stroke-width="5"/>
+    <circle cx="360" cy="540" r="6" fill="#c6f135"/>
+    <circle cx="560" cy="420" r="17" fill="#1b1b1b" stroke="#c6f135" stroke-width="5"/>
+    <path d="M552 420 L 558 427 L 570 412" fill="none" stroke="#c6f135" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="780" cy="300" r="17" fill="#1b1b1b" stroke="#4a4a4a" stroke-width="5"/>
+    <circle cx="780" cy="300" r="6" fill="#4a4a4a"/>
+    <rect x="978" y="176" width="24" height="24" fill="#c6f135" transform="rotate(45 990 188)"/>
+  </g>
+
+  <!-- AI orb -->
+  <circle cx="920" cy="560" r="120" fill="url(#orb)"/>
+  <ellipse cx="920" cy="560" rx="86" ry="34" fill="none" stroke="#c6f135" stroke-width="2" opacity=".45" transform="rotate(-18 920 560)"/>
+  <circle cx="920" cy="560" r="40" fill="#1b1b1b" stroke="#c6f135" stroke-width="5"/>
+  <path d="M920 540 L 928 556 L 944 560 L 928 566 L 920 582 L 912 566 L 896 560 L 912 556 Z" fill="#c6f135"/>
+  <g stroke="#c6f135" stroke-width="2" opacity=".5">
+    <line x1="920" y1="520" x2="920" y2="498"/>
+    <line x1="960" y1="560" x2="982" y2="560"/>
+    <line x1="948" y1="532" x2="964" y2="516"/>
+  </g>
+  <g fill="#c6f135">
+    <circle cx="920" cy="494" r="5"/><circle cx="986" cy="560" r="5"/><circle cx="968" cy="512" r="4"/>
+  </g>
+  <text x="120" y="726" font-family="'JetBrains Mono',monospace" font-size="19" letter-spacing="5" fill="#6f7d22">CAREER ROADMAP</text>
+</svg>

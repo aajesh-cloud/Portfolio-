@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <defs>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="#232323" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="ground" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c6f135" stop-opacity=".22"/>
+      <stop offset="100%" stop-color="#c6f135" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="800" fill="#1b1b1b"/>
+  <rect width="1200" height="800" fill="url(#grid)" opacity=".7"/>
+  <ellipse cx="470" cy="646" rx="330" ry="46" fill="url(#ground)"/>
+  <line x1="90" y1="642" x2="1120" y2="642" stroke="#2c2c2c" stroke-width="2"/>
+
+  <!-- charging post -->
+  <rect x="822" y="248" width="104" height="394" rx="12" fill="#202020" stroke="#3d3d3d" stroke-width="3"/>
+  <rect x="840" y="276" width="68" height="86" rx="6" fill="#0e1408" stroke="#c6f135" stroke-width="2"/>
+  <path d="M872 292 L856 322 H868 L860 348 L882 316 H870 Z" fill="#c6f135"/>
+  <rect x="840" y="392" width="44" height="7" rx="3.5" fill="#c6f135" opacity=".85"/>
+  <rect x="840" y="410" width="58" height="7" rx="3.5" fill="#c6f135" opacity=".5"/>
+  <rect x="840" y="428" width="32" height="7" rx="3.5" fill="#c6f135" opacity=".28"/>
+  <circle cx="874" cy="560" r="18" fill="#181818" stroke="#3d3d3d" stroke-width="3"/>
+
+  <!-- cable -->
+  <path d="M926 340 C 900 420 820 470 762 512" fill="none" stroke="#c6f135" stroke-width="16" stroke-linecap="round" opacity=".35" filter="url(#glow)"/>
+  <path d="M926 340 C 900 420 820 470 762 512" fill="none" stroke="#c6f135" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- car -->
+  <path d="M214 582 L 220 512 C 224 490 244 478 272 474 L 360 466 C 382 450 404 432 440 428 L 520 424 C 556 424 578 442 594 464 L 664 472 C 696 478 710 498 712 522 L 714 582 Z" fill="#262626" stroke="#454545" stroke-width="3"/>
+  <path d="M352 464 C 376 446 402 430 442 426 L 518 422" fill="none" stroke="#c6f135" stroke-width="3" opacity=".55"/>
+  <path d="M336 462 L 556 458 L 534 434 L 402 436 Z" fill="#c6f135" opacity=".14" stroke="#c6f135" stroke-opacity=".3" stroke-width="2"/>
+  <line x1="452" y1="466" x2="452" y2="574" stroke="#3a3a3a" stroke-width="2"/>
+  <rect x="694" y="516" width="20" height="14" rx="3" fill="#c6f135"/>
+  <circle cx="330" cy="582" r="58" fill="#141414" stroke="#3a3a3a" stroke-width="14"/>
+  <circle cx="330" cy="582" r="19" fill="#1b1b1b" stroke="#c6f135" stroke-width="5"/>
+  <circle cx="610" cy="582" r="58" fill="#141414" stroke="#3a3a3a" stroke-width="14"/>
+  <circle cx="610" cy="582" r="19" fill="#1b1b1b" stroke="#c6f135" stroke-width="5"/>
+  <ellipse cx="460" cy="644" rx="270" ry="12" fill="#000" opacity=".45"/>
+
+  <text x="120" y="722" font-family="'JetBrains Mono',monospace" font-size="19" letter-spacing="5" fill="#6f7d22">EV CHARGING</text>
+</svg>

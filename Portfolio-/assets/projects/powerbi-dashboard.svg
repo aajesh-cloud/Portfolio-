@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img">
+  <defs>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="#232323" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="800" fill="#141414"/>
+  <rect width="1200" height="800" fill="url(#grid)" opacity=".5"/>
+
+  <!-- dashboard panel -->
+  <rect x="140" y="106" width="920" height="580" rx="14" fill="#1f1f1f" stroke="#3a3a3a" stroke-width="3"/>
+  <rect x="172" y="142" width="24" height="24" rx="4" fill="#c6f135"/>
+  <rect x="212" y="148" width="120" height="9" rx="4.5" fill="#3a3a3a"/>
+  <rect x="212" y="164" width="70" height="7" rx="3.5" fill="#2e2e2e"/>
+  <rect x="940" y="146" width="90" height="18" rx="9" fill="#2a2a2a"/>
+
+  <!-- KPI tiles -->
+  <g>
+    <rect x="172" y="200" width="256" height="104" rx="8" fill="#262626" stroke="#343434" stroke-width="2"/>
+    <rect x="192" y="222" width="16" height="16" rx="3" fill="#c6f135"/>
+    <rect x="192" y="254" width="110" height="9" rx="4.5" fill="#c6f135" opacity=".85"/>
+    <rect x="192" y="272" width="66" height="7" rx="3.5" fill="#464646"/>
+    <polyline points="380,266 396,248 410,256 424,232" fill="none" stroke="#c6f135" stroke-width="3"/>
+  </g>
+  <g>
+    <rect x="452" y="200" width="256" height="104" rx="8" fill="#262626" stroke="#343434" stroke-width="2"/>
+    <rect x="472" y="222" width="16" height="16" rx="3" fill="#c6f135"/>
+    <rect x="472" y="254" width="88" height="9" rx="4.5" fill="#c6f135" opacity=".85"/>
+    <rect x="472" y="272" width="120" height="7" rx="3.5" fill="#464646"/>
+    <polyline points="660,270 676,258 690,262 704,240" fill="none" stroke="#c6f135" stroke-width="3"/>
+  </g>
+  <g>
+    <rect x="732" y="200" width="256" height="104" rx="8" fill="#262626" stroke="#343434" stroke-width="2"/>
+    <rect x="752" y="222" width="16" height="16" rx="3" fill="#c6f135"/>
+    <rect x="752" y="254" width="130" height="9" rx="4.5" fill="#c6f135" opacity=".85"/>
+    <rect x="752" y="272" width="52" height="7" rx="3.5" fill="#464646"/>
+    <polyline points="940,268 956,260 970,266 984,236" fill="none" stroke="#c6f135" stroke-width="3"/>
+  </g>
+
+  <!-- bar chart -->
+  <rect x="172" y="328" width="520" height="332" rx="8" fill="#232323" stroke="#303030" stroke-width="2"/>
+  <g stroke="#2e2e2e" stroke-width="1.5">
+    <line x1="200" y1="420" x2="664" y2="420"/>
+    <line x1="200" y1="480" x2="664" y2="480"/>
+    <line x1="200" y1="540" x2="664" y2="540"/>
+    <line x1="200" y1="600" x2="664" y2="600"/>
+  </g>
+  <g fill="#c6f135">
+    <rect x="212" y="540" width="42" height="60" rx="3" opacity=".45"/>
+    <rect x="274" y="500" width="42" height="100" rx="3" opacity=".45"/>
+    <rect x="336" y="516" width="42" height="84" rx="3" opacity=".45"/>
+    <rect x="398" y="458" width="42" height="142" rx="3" opacity=".65"/>
+    <rect x="460" y="478" width="42" height="122" rx="3" opacity=".65"/>
+    <rect x="522" y="400" width="42" height="200" rx="3"/>
+    <rect x="584" y="432" width="42" height="168" rx="3" opacity=".8"/>
+  </g>
+  <circle cx="543" cy="384" r="5" fill="#c6f135"/>
+
+  <!-- donut -->
+  <circle cx="880" cy="404" r="62" fill="none" stroke="#2e2e2e" stroke-width="26"/>
+  <circle cx="880" cy="404" r="62" fill="none" stroke="#c6f135" stroke-width="26"
+          stroke-dasharray="272 390" transform="rotate(-90 880 404)"/>
+  <circle cx="880" cy="404" r="30" fill="#232323"/>
+  <rect x="788" y="492" width="70" height="7" rx="3.5" fill="#3a3a3a"/>
+  <rect x="872" y="492" width="44" height="7" rx="3.5" fill="#2e2e2e"/>
+
+  <!-- line chart -->
+  <rect x="732" y="524" width="304" height="136" rx="8" fill="#232323" stroke="#303030" stroke-width="2"/>
+  <polyline points="756,626 786,608 816,616 846,588 876,598 906,566 936,576 966,548 996,556 1016,532"
+            fill="none" stroke="#c6f135" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <g fill="#c6f135">
+    <circle cx="846" cy="588" r="4"/><circle cx="936" cy="576" r="4"/><circle cx="1016" cy="532" r="4"/>
+  </g>
+</svg>
