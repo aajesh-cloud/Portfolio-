@@ -10,6 +10,7 @@ COPY style.css /usr/share/nginx/html/
 COPY main.js /usr/share/nginx/html/
 COPY i18n.js /usr/share/nginx/html/
 COPY sitemap.xml /usr/share/nginx/html/
+COPY robots.txt /usr/share/nginx/html/
 
 # Copy assets (images, fonts, favicon)
 COPY assets /usr/share/nginx/html/assets/

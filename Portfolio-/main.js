@@ -66,7 +66,7 @@ const EMAILJS_SERVICE_ID = 'service_cqol1nq';
 const EMAILJS_TEMPLATE_ID = 'template_9ju1caw';
 // Initialize EmailJS
 (function() {
-  emailjs.init(EMAILJS_PUBLIC_KEY);
+  if (window.emailjs) emailjs.init(EMAILJS_PUBLIC_KEY);
 })();
 
 // Handle form submission

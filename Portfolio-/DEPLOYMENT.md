@@ -61,7 +61,7 @@ Complete instructions for deploying your portfolio to various platforms.
 docker build -t portfolio:latest .
 
 # Run container
-docker run -d -p 8080:8080 --name portfolio portfolio:latest
+docker run -d -p 8080:80 --name portfolio portfolio:latest
 
 # Visit http://localhost:8080
 ```
@@ -84,17 +84,17 @@ cd Portfolio-
 
 # Build & run
 docker build -t portfolio:latest .
-docker run -d -p 80:8080 --name portfolio --restart unless-stopped portfolio:latest
+docker run -d -p 80:80 --name portfolio --restart unless-stopped portfolio:latest
 ```
 
-**With Nginx Reverse Proxy:**
+**With Nginx Reverse Proxy:** (run the container with `-p 8080:80` instead)
 ```nginx
 server {
     listen 80;
     server_name yourdomain.com;
     
     location / {
-        proxy_pass http://localhost:8080;
+        proxy_pass http://127.0.0.1:8080;
         proxy_set_header Host $host;
         proxy_set_header X-Real-IP $remote_addr;
     }
@@ -114,7 +114,7 @@ server {
 
 **Run from Docker Hub:**
 ```bash
-docker run -d -p 8080:8080 YOUR_DOCKER_USERNAME/portfolio:latest
+docker run -d -p 8080:80 YOUR_DOCKER_USERNAME/portfolio:latest
 ```
 
 ---

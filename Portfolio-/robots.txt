@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aajesh-cloud.github.io/Portfolio-/sitemap.xml
